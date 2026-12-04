@@ -1,6 +1,6 @@
 {
-  "version": "374",
-  "notes": "Bản V374:\n• Sửa chức năng Thu hồi/Sửa: khắc phục lỗi đọc hồ sơ có giới tính Chưa xác định.\n• Mẫu 09/BH tự lấy ngày lập hiện tại khi mở app, vẫn cho phép chỉnh thủ công.",
-  "download_url": "https://github.com/medcuulong/app-doichieu01BH-update/releases/download/V374/DoiChieu01BH_v374_Portable.zip",
-  "manual_download_url": "https://drive.google.com/file/d/1yvJkHsroG-mOtfrmkMjFCGyIc5x4ArJG/view?usp=sharing"
+  "version": "375",
+  "notes": "Bản V375:\n• Fix lỗi chữ ký số EasySign.",
+  "download_url": "https://github.com/medcuulong/app-doichieu01BH-update/releases/download/V375/DoiChieu01BH_v375_Portable.zip",
+  "manual_download_url": "https://drive.google.com/file/d/1UcOKQD_Ec5SSVgnnqv-G5hzZ8bGoCY6o/view?usp=sharing"
 }
