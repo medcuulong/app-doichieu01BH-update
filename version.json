@@ -1,6 +1,6 @@
 {
   "version": "376",
-  "notes": "Bản V376 – Bổ sung chi phí mới trên Mẫu 09/BH\nMở Hồ sơ Mẫu 09/BH → Nạp XML ▼ → Bổ sung chi phí mới.\n\n• Đối chiếu 2 tệp XML. Chọn bản đã gửi Cổng và bản HIS đã hiệu chỉnh. App giữ chi phí, mức hưởng và tổng của HIS. Chỉ tính lại tổng khi bạn chọn.\n• Nhập thủ công. Thêm, sửa hoặc bỏ từng khoản thuốc (XML2), DVKT và vật tư (XML3) trong cùng hồ sơ. App gợi ý mức hưởng BHYT và tự cộng tổng XML1.\n• Thu hồi / Sửa. Đã sửa lỗi nhận diện mã cơ sở có chữ, phân biệt chữ O và số 0.",
+  "notes": "Bản V376 – Bổ sung chi phí mới trên Mẫu 09/BH\nMở Hồ sơ Mẫu 09/BH → Nạp XML ▼ → Bổ sung chi phí mới.\n• Thu hồi / Sửa. Đã sửa lỗi nhận diện mã cơ sở có chữ, phân biệt chữ O và số 0.",
   "download_url": "https://github.com/medcuulong/app-doichieu01BH-update/releases/download/V376/DoiChieu01BH_v376_Portable.zip",
   "manual_download_url": "https://drive.google.com/file/d/1fUaRibMb65T3U1vqXHoCiWzFPMAr7pox/view?usp=sharing"
 }
