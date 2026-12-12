@@ -1,6 +1,6 @@
 {
-  "version": "376",
-  "notes": "Bản V376 – Bổ sung chi phí mới trên Mẫu 09/BH\nMở Hồ sơ Mẫu 09/BH → Nạp XML ▼ → Bổ sung chi phí mới.\n• Thu hồi / Sửa. Đã sửa lỗi nhận diện mã cơ sở có chữ, phân biệt chữ O và số 0.",
-  "download_url": "https://github.com/medcuulong/app-doichieu01BH-update/releases/download/V376/DoiChieu01BH_v376_Portable.zip",
-  "manual_download_url": "https://drive.google.com/file/d/1fUaRibMb65T3U1vqXHoCiWzFPMAr7pox/view?usp=sharing"
+  "version": "377",
+  "notes": "Bản V377 – Thêm tính năng sửa nhanh cho chức năng bổ sung chi phí mẫu 09/BH.",
+  "download_url": "https://github.com/medcuulong/app-doichieu01BH-update/releases/download/V377/DoiChieu01BH_v377_Portable.zip",
+  "manual_download_url": "https://drive.google.com/file/d/1hqurGv54kgXJ0HXJl7dU5tOfttG_YyVu/view?usp=sharing"
 }
